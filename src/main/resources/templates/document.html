@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="ru" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Document Editor</title>
+</head>
+<body>
+<h1>Document Editor</h1>
+<svg width="400" height="60" font-family="monospace" font-size="16" xml:space="preserve">
+    <text th:each="t : ${texts}" th:x="${t.x}" th:y="${t.y}" th:text="${t.text}"></text>
+</svg>
+</body>
+</html>
